@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>テーマパークのほとりで ~By the ThemePark~</title>
+<meta name="description" content="忘れられたテーマパークに迷い込んだ姉妹の、ドット絵探索アドベンチャー。">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#2e2a45; --card:#f6efe4; --ink:#3a3348; --accent:#d98c6a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.9;
+         font-family:'Shippori Mincho B1', serif; }
+  header { text-align:center; color:var(--card); padding:0 0 16px; }
+  h1 { margin:0 auto; max-width:960px; font-size:1.4rem; }
+  h1 img { display:block; width:100%; height:auto; }
+  section { background:var(--card); max-width:960px; margin:24px auto; padding:32px 24px; }
+  h2 { font-size:1.2rem; text-align:center; border-bottom:1px solid var(--accent); padding-bottom:8px; }
+  .shots { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+  .shots img { width:100%; image-rendering:pixelated; }
+  dt { font-weight:600; } dd { margin:0 0 8px; }
+  .btn { display:inline-block; margin:6px; padding:10px 24px; border:1px solid var(--accent);
+         border-radius:999px; color:var(--ink); text-decoration:none; }
+  .center { text-align:center; }
+  footer { text-align:center; color:var(--card); padding:24px; font-size:.8rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- タイトル画像：images/title.png を同じ名前で上書きすれば差し替わる -->
+  <h1><img src="images/title.png" alt="テーマパークのほとりで ~By the ThemePark~"></h1>
+  <p>――記憶の数だけ、<ruby>存在<rt>かたち</rt></ruby>がある――</p>
+</header>
+
+<main>
+  <section>
+    <h2>あらすじ</h2>
+    <p>家族でテーマパーク「オルティナランド」に遊びに来たユーウ。</p>
+    <p>ところが、トイレから出ると、そこには誰もいない不思議な世界が広がっていた。<br>
+    姉のムームーともはぐれてしまい、見慣れない場所をさまようユーウ。</p>
+    <p>ここは一体どこなのか？ 無事に元の世界へ帰ることはできるのか？</p>
+    <p>不思議なテーマパークを探索しながら、そこに暮らす住人たちと出会い、
+    少しずつ世界の謎に触れていく。</p>
+  </section>
+
+  <section>
+    <h2>ゲームについて</h2>
+    <p>どこか懐かしく、不思議な雰囲気のテーマパークを探索するアドベンチャーゲームです。</p>
+    <ul>
+      <li>園内を歩き回り、気になる場所や物を調べる</li>
+      <li>個性豊かなマスコットたちと出会う</li>
+      <li>会話や探索から手がかりを見つけ、謎を解く</li>
+      <li>かわいらしさの中に、ときどき不穏さや寂しさが顔を覗かせる</li>
+    </ul>
+    <p>戦闘を主軸としたゲームではありません。
+    気になるものを調べたり、会話を楽しんだりしながら進めてください。</p>
+  </section>
+
+  <section>
+    <h2>ゲーム画面</h2>
+    <div class="shots">
+      <img src="images/shot1.png" alt="ゲーム画面1">
+      <img src="images/shot2.png" alt="ゲーム画面2">
+    </div>
+  </section>
+
+  <section>
+    <h2>体験版（ゲームメグリンにて限定公開中）</h2>
+    <dl>
+      <dt>ジャンル</dt><dd>探索アドベンチャー／微ホラー<br>
+      （残酷な表現や、突然の大きな音・驚かせる演出はありません）</dd>
+      <dt>対応環境</dt><dd>PCブラウザ（確認ブラウザ：Google Chrome）</dd>
+      <dt>プレイ時間</dt><dd>30～60分程度（目安）</dd>
+      <dt>実況・配信</dt><dd>OKです。SNS等でのプレイレポや感想も励みになります。</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>作品情報</h2>
+    <dl>
+      <dt>タイトル</dt><dd>テーマパークのほとりで（By The ThemePark）</dd>
+      <dt>製品版</dt><dd>PC（制作中）／無料</dd>
+      <dt>制作</dt><dd>のぶこふ（Nobkovskii）／RPGツクールMZ使用</dd>
+    </dl>
+    <p class="center">
+      <a class="btn" href="https://note.com/nobkovskii/m/m4dc0b164f032">テマほと通信（note）</a>
+    </p>
+  </section>
+
+  <section class="center">
+    <h2>お問合わせ</h2>
+    <p>不具合報告・感想・質問は、フォームかXのDMへどうぞ。（別タブで開きます）</p>
+    <a class="btn" href="https://forms.gle/NNHKhkdFUuhPC81VA" target="_blank" rel="noopener">お問合わせフォーム（Googleフォーム）</a>
+    <a class="btn" href="https://x.com/nobkovskii" target="_blank" rel="noopener">X</a>
+  </section>
+</main>
+
+<footer>© のぶこふ（Nobkovskii）</footer>
+</body>
+</html>
